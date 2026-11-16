@@ -1,0 +1,35 @@
+name: 🐛 Bug Report
+description: Report an issue in the Omnesight Java/Kotlin SDK
+title: "[BUG]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reporting an issue with the Omnesight Java SDK!
+  - type: dropdown
+    id: component
+    attributes:
+      label: SDK Component
+      options:
+        - "Omnesight Client / Connection"
+        - "Hackmalim / Sandalfon"
+        - "Telemetry Ingestion"
+        - "ERP & Financial Reconciliation"
+        - "Supervised Action Protocol (SAP)"
+        - "Sandbox Mode"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SDK Version
+      placeholder: "e.g. 1.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal Reproduction Snippet
+      placeholder: "Omnesight client = Omnesight.create(...);"
+    validations:
+      required: true
