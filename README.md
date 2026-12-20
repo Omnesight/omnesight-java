@@ -89,6 +89,16 @@ System.out.println(res.engineId()); // "sandbox-engine-001"
 
 ---
 
+## AI Coding Agent Skill (`SKILL.md`)
+
+Using Claude Code, Codex, Cursor, or Antigravity? Load [`SKILL.md`](SKILL.md) into your workspace or install via:
+
+```bash
+npx skills add Omnesight/omnesight-java
+```
+
+---
+
 ## Security & Contributions
 
 - Reporting vulnerabilities: [SECURITY.md](SECURITY.md)
